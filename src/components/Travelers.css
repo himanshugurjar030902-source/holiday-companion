@@ -1,0 +1,101 @@
+.travelers {
+  width: 100%;
+  padding: 80px 40px;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+.travelers h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.travelers-subtitle {
+  font-size: 17px;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+.travelers-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.traveler-card {
+  flex: 1;
+  padding: 30px 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.traveler-card:hover {
+  transform: translateY(-8px);
+}
+
+.traveler-card img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.traveler-card h3 {
+  font-size: 21px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.traveler-card p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.traveler-card span {
+  display: block;
+  font-size: 14px;
+  color: #ff6b35;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.traveler-card button {
+  padding: 11px 25px;
+  background-color: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.traveler-card button:hover {
+  background-color: #e85a28;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .travelers-container {
+    flex-direction: column;
+  }
+
+  .travelers {
+    padding: 60px 20px;
+  }
+
+  .travelers h2 {
+    font-size: 28px;
+  }
+}
