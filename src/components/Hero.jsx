@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Hero.css";
 
 function Hero() {
@@ -16,9 +17,9 @@ function Hero() {
           and make unforgettable travel memories.
         </p>
 
-        <button className="hero-btn">
+        <Link to="/find-companion" className="hero-btn">
           Find Your Companion
-        </button>
+        </Link>
       </div>
     </section>
   );

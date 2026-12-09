@@ -1,0 +1,164 @@
+/* Create Trip Page */
+.create-trip-page {
+  min-height: 85vh;
+  background: linear-gradient(135deg, #f5f7fa, #e8f0fe);
+  padding: 45px 20px;
+  box-sizing: border-box;
+}
+
+/* Form Container */
+.trip-container {
+  width: 100%;
+  max-width: 750px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+  box-sizing: border-box;
+}
+
+/* Heading */
+.trip-container h1 {
+  text-align: center;
+  font-size: clamp(25px, 4vw, 32px);
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.trip-container > p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+/* Form Rows */
+.trip-row {
+  display: flex;
+  gap: 18px;
+}
+
+.trip-row .form-group {
+  flex: 1;
+  min-width: 0;
+}
+
+.trip-container .form-group {
+  margin-bottom: 17px;
+}
+
+/* Labels */
+.trip-container .form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 7px;
+  color: #333;
+}
+
+/* Inputs */
+.trip-container input,
+.trip-container select,
+.trip-container textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+.trip-container input:focus,
+.trip-container select:focus,
+.trip-container textarea:focus {
+  border-color: #ff6b35;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+.trip-container textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Button */
+.trip-container button {
+  width: 100%;
+  padding: 13px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.trip-container button:hover {
+  background: #e85a28;
+  transform: translateY(-2px);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .create-trip-page {
+    padding: 35px 18px;
+  }
+
+  .trip-container {
+    padding: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .create-trip-page {
+    padding: 25px 15px;
+  }
+
+  .trip-container {
+    padding: 25px 20px;
+    border-radius: 12px;
+  }
+
+  .trip-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .trip-container h1 {
+    font-size: 25px;
+  }
+
+  .trip-container > p {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .trip-container .form-group {
+    margin-bottom: 15px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+  .trip-container {
+    padding: 22px 16px;
+  }
+
+  .trip-container h1 {
+    font-size: 23px;
+  }
+
+  .trip-container input,
+  .trip-container select,
+  .trip-container textarea {
+    font-size: 13px;
+    padding: 11px;
+  }
+}

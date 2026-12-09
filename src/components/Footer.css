@@ -1,0 +1,141 @@
+/* FOOTER */
+.footer {
+  width: 100%;
+  background: linear-gradient(135deg, #142b4a, #1d3557);
+  color: #ffffff;
+  padding: 65px 5% 20px;
+  box-sizing: border-box;
+}
+
+/* FOOTER CONTAINER */
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 45px;
+}
+
+/* FOOTER COLUMNS */
+.footer-about,
+.footer-links,
+.footer-contact {
+  min-width: 0;
+}
+
+/* BRAND NAME */
+.footer-about h2 {
+  font-size: 26px;
+  margin: 0 0 20px;
+  color: #ff853d;
+}
+
+/* COLUMN HEADINGS */
+.footer-container h3 {
+  font-size: 19px;
+  margin: 0 0 22px;
+  color: #ffffff;
+}
+
+/* DESCRIPTION */
+.footer-about p,
+.footer-contact p {
+  font-size: 15px;
+  color: #cbd5e1;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+/* QUICK LINKS */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 13px;
+}
+
+.footer-links ul li a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #ff853d;
+  padding-left: 5px;
+}
+
+/* CONTACT */
+.footer-contact p {
+  overflow-wrap: anywhere;
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  padding-top: 22px;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  color: #aebdce;
+  margin: 0;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+  }
+
+  .footer-about {
+    grid-column: 1 / -1;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .footer {
+    padding: 50px 22px 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .footer-about {
+    grid-column: auto;
+  }
+
+  .footer-about h2 {
+    font-size: 23px;
+  }
+
+  .footer-container h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  .footer-about p,
+  .footer-contact p {
+    font-size: 14px;
+  }
+
+  .footer-links ul li {
+    margin-bottom: 11px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+}

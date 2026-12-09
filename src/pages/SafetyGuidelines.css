@@ -1,0 +1,163 @@
+.safety-page {
+  min-height: 80vh;
+  padding: 60px 20px;
+  background: #f4f8fb;
+}
+
+.safety-header {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.safety-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #e0f2fe;
+  color: #0369a1;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.safety-header h1 {
+  color: #183b56;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.safety-header p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.safety-alert {
+  max-width: 950px;
+  margin: 0 auto 30px;
+  padding: 22px 25px;
+  display: flex;
+  gap: 18px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+}
+
+.safety-alert > span {
+  font-size: 28px;
+}
+
+.safety-alert h3 {
+  color: #9a3412;
+  margin-bottom: 8px;
+}
+
+.safety-alert p {
+  color: #7c2d12;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.safety-guidelines-container {
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.safety-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.safety-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.safety-icon {
+  min-width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eaf5ff;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+.safety-card h2 {
+  color: #183b56;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.safety-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.safety-emergency {
+  max-width: 950px;
+  margin: 40px auto 0;
+  padding: 35px 20px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+}
+
+.safety-emergency h2 {
+  color: #183b56;
+  margin-bottom: 12px;
+}
+
+.safety-emergency p {
+  color: #64748b;
+  margin-bottom: 22px;
+}
+
+.safety-contact-btn {
+  display: inline-block;
+  padding: 13px 25px;
+  background: #2196f3;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.safety-contact-btn:hover {
+  background: #1475c8;
+}
+
+@media (max-width: 700px) {
+  .safety-page {
+    padding: 40px 15px;
+  }
+
+  .safety-header h1 {
+    font-size: 29px;
+  }
+
+  .safety-guidelines-container {
+    grid-template-columns: 1fr;
+  }
+
+  .safety-alert {
+    padding: 18px;
+  }
+
+  .safety-card {
+    padding: 20px;
+  }
+}

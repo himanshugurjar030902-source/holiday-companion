@@ -1,0 +1,255 @@
+.find-companion-page {
+  min-height: 85vh;
+  background: #f5f7fa;
+  padding-bottom: 60px;
+}
+
+/* Header */
+
+.companion-header {
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+.companion-header h1 {
+  font-size: clamp(25px, 4vw, 36px);
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.companion-header p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Search Filters */
+
+.companion-filters {
+  max-width: 1100px;
+  margin: 0 auto 40px;
+  padding: 22px;
+  display: flex;
+  gap: 15px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+.companion-filters input,
+.companion-filters select {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  color: #444;
+}
+
+.companion-filters input:focus,
+.companion-filters select:focus {
+  border-color: #ff6b35;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+.companion-filters button {
+  padding: 13px 25px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.companion-filters button:hover {
+  background: #e85a28;
+  transform: translateY(-2px);
+}
+
+/* Companion Cards */
+
+.companion-container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  box-sizing: border-box;
+}
+
+.companion-card {
+  min-width: 0;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.companion-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.companion-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.companion-card h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.companion-location {
+  color: #777;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.companion-details {
+  text-align: left;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.companion-details p {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.companion-details p:last-child {
+  margin-bottom: 0;
+}
+
+/* Profile Actions */
+
+.companion-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+/* Like Button */
+
+.like-profile-btn {
+  width: 100%;
+  padding: 12px;
+  background: #fff;
+  color: #e05252;
+  border: 1px solid #e05252;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.like-profile-btn:hover {
+  background: #fff0f0;
+}
+
+/* View Profile Button */
+
+.companion-card-actions .view-profile-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #ff6b35;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.companion-card-actions .view-profile-btn:hover {
+  background: #e85a28;
+  transform: translateY(-2px);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .companion-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .companion-filters {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .companion-header {
+    padding: 35px 18px 25px;
+  }
+
+  .companion-header p {
+    font-size: 14px;
+  }
+
+  .companion-filters {
+    flex-direction: column;
+    margin: 0 15px 30px;
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .companion-filters input,
+  .companion-filters select,
+  .companion-filters button {
+    width: 100%;
+    min-height: 45px;
+    box-sizing: border-box;
+  }
+
+  .companion-container {
+    grid-template-columns: 1fr;
+    padding: 0 15px;
+    gap: 18px;
+  }
+
+  .companion-card {
+    padding: 22px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 360px) {
+  .companion-header h1 {
+    font-size: 24px;
+  }
+
+  .companion-card {
+    padding: 18px;
+  }
+}zx
