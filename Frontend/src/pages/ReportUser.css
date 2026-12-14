@@ -1,0 +1,165 @@
+/* REPORT PAGE */
+.report-page {
+  min-height: 100vh;
+  padding: 60px 20px;
+  box-sizing: border-box;
+  background:
+    linear-gradient(rgba(20, 43, 68, 0.68), rgba(20, 43, 68, 0.76)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=85");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* REPORT CONTAINER */
+.report-container {
+  max-width: 650px;
+  margin: auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.report-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.report-badge {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #fff0e9;
+  color: #e85d27;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.report-header h1 {
+  margin: 18px 0 10px;
+  color: #183b56;
+  font-size: 32px;
+}
+
+.report-header p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* FORM */
+.report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.report-warning {
+  padding: 14px;
+  margin-bottom: 12px;
+  background: #fff7ed;
+  color: #9a3412;
+  border-left: 4px solid #f97316;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.report-form label {
+  color: #334155;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.report-form input,
+.report-form select,
+.report-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+  box-sizing: border-box;
+  background: white;
+}
+
+.report-form input:focus,
+.report-form select:focus,
+.report-form textarea:focus {
+  border-color: #ff6b35;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.12);
+}
+
+.report-form textarea {
+  resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+.report-submit-btn {
+  margin-top: 15px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.report-submit-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+/* BACK LINK */
+.report-back-link {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+  color: #ff6b35;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.report-back-link:hover {
+  text-decoration: underline;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .report-container {
+    padding: 32px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .report-page {
+    padding: 35px 15px;
+    background-attachment: scroll;
+  }
+
+  .report-container {
+    padding: 25px 18px;
+  }
+
+  .report-header h1 {
+    font-size: 26px;
+  }
+
+  .report-header p {
+    font-size: 14px;
+  }
+
+  .report-form input,
+  .report-form select,
+  .report-form textarea {
+    font-size: 14px;
+  }
+}

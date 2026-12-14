@@ -1,0 +1,190 @@
+/* SAFETY PAGE */
+.safety-page {
+  min-height: 80vh;
+  padding: 60px 20px;
+  box-sizing: border-box;
+  background:
+    linear-gradient(rgba(20, 43, 68, 0.68), rgba(20, 43, 68, 0.76)),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=2000&q=85");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* HEADER */
+.safety-header {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.safety-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #fff0e9;
+  color: #e85d27;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.safety-header h1 {
+  color: white;
+  font-size: clamp(29px, 4vw, 40px);
+  margin-bottom: 15px;
+}
+
+.safety-header p {
+  color: #e2eaf2;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* IMPORTANT SAFETY ALERT */
+.safety-alert {
+  max-width: 950px;
+  margin: 0 auto 30px;
+  padding: 22px 25px;
+  display: flex;
+  gap: 18px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.safety-alert > span {
+  font-size: 28px;
+}
+
+.safety-alert h3 {
+  color: #9a3412;
+  margin-bottom: 8px;
+}
+
+.safety-alert p {
+  color: #7c2d12;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* GUIDELINES GRID */
+.safety-guidelines-container {
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* SAFETY CARDS */
+.safety-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-bottom: 3px solid #ff6b35;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.safety-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+}
+
+.safety-icon {
+  min-width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff0e9;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+.safety-card h2 {
+  color: #183b56;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.safety-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* EMERGENCY SECTION */
+.safety-emergency {
+  max-width: 950px;
+  margin: 40px auto 0;
+  padding: 35px 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.safety-emergency h2 {
+  color: #183b56;
+  margin-bottom: 12px;
+}
+
+.safety-emergency p {
+  color: #64748b;
+  margin-bottom: 22px;
+  line-height: 1.7;
+}
+
+.safety-contact-btn {
+  display: inline-block;
+  padding: 13px 25px;
+  background: #ff6b35;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.safety-contact-btn:hover {
+  background: #e85d27;
+  transform: translateY(-2px);
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 700px) {
+  .safety-page {
+    padding: 40px 15px;
+    background-attachment: scroll;
+  }
+
+  .safety-header h1 {
+    font-size: 29px;
+  }
+
+  .safety-header p {
+    font-size: 14px;
+  }
+
+  .safety-guidelines-container {
+    grid-template-columns: 1fr;
+  }
+
+  .safety-alert {
+    padding: 18px;
+  }
+
+  .safety-card {
+    padding: 20px;
+  }
+
+  .safety-emergency {
+    padding: 28px 18px;
+  }
+}

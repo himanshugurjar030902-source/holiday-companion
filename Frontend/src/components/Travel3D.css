@@ -1,0 +1,59 @@
+.travel3d-section {
+width: 100%;
+padding: 75px 20px;
+box-sizing: border-box;
+background: linear-gradient(180deg, #f0f8ff, #ffffff);
+overflow: hidden;
+}
+
+.travel3d-heading {
+text-align: center;
+margin-bottom: 35px;
+}
+
+.travel3d-heading span {
+color: #1685c5;
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 3px;
+}
+
+.travel3d-heading h2 {
+color: #153b5b;
+font-size: clamp(28px, 4vw, 44px);
+font-weight: 800;
+margin: 12px 0;
+}
+
+.travel3d-heading p {
+color: #64748b;
+font-size: 16px;
+}
+
+.travel3d-canvas {
+width: 100%;
+max-width: 1200px;
+height: 550px;
+margin: auto;
+overflow: hidden;
+border-radius: 25px;
+background: #a9dcf5;
+box-shadow: 0 20px 50px rgba(25, 70, 100, 0.15);
+}
+
+@media (max-width: 768px) {
+.travel3d-section {
+padding: 50px 12px;
+}
+
+.travel3d-canvas {
+height: 380px;
+border-radius: 16px;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+.travel3d-canvas {
+scroll-behavior: auto;
+}
+}

@@ -1,0 +1,138 @@
+/* DESTINATIONS SECTION */
+.destinations {
+width: 100%;
+padding: 85px 5%;
+text-align: center;
+box-sizing: border-box;
+background:
+linear-gradient(rgba(12, 35, 55, 0.78), rgba(12, 35, 55, 0.88)),
+url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=85");
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+
+/* HEADING */
+.destinations h2 {
+font-size: clamp(28px, 4vw, 38px);
+font-weight: 800;
+color: #ffffff;
+margin-bottom: 15px;
+}
+
+/* SUBTITLE */
+.destinations-subtitle {
+font-size: 17px;
+line-height: 1.6;
+color: #e5edf5;
+margin-bottom: 45px;
+}
+
+/* DESTINATION CONTAINER */
+.destinations-container {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 30px;
+max-width: 1200px;
+margin: 0 auto;
+}
+
+/* DESTINATION CARD */
+.destination-card {
+min-width: 0;
+background: #ffffff;
+border-radius: 18px;
+overflow: hidden;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+transition: all 0.35s ease;
+}
+
+.destination-card:hover {
+transform: translateY(-10px);
+box-shadow: 0 18px 38px rgba(0, 0, 0, 0.35);
+}
+
+/* DESTINATION IMAGE */
+.destination-card img {
+width: 100%;
+height: 250px;
+object-fit: cover;
+display: block;
+transition: transform 0.5s ease;
+}
+
+.destination-card:hover img {
+transform: scale(1.08);
+}
+
+/* DESTINATION INFO */
+.destination-info {
+padding: 25px 20px;
+}
+
+.destination-info h3 {
+font-size: 23px;
+margin: 0 0 12px;
+color: #173b70;
+}
+
+.destination-info p {
+font-size: 15px;
+line-height: 1.7;
+color: #666;
+margin: 0;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+.destinations-container {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 22px;
+}
+
+.destination-card:last-child {
+grid-column: 1 / -1;
+max-width: 500px;
+width: 100%;
+justify-self: center;
+}
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+.destinations {
+padding: 55px 18px;
+background-attachment: scroll;
+}
+
+.destinations-container {
+grid-template-columns: 1fr;
+gap: 22px;
+}
+
+.destination-card:last-child {
+grid-column: auto;
+max-width: none;
+}
+
+.destinations-subtitle {
+font-size: 15px;
+margin-bottom: 30px;
+}
+
+.destination-card img {
+height: 220px;
+}
+
+.destination-info {
+padding: 22px 18px;
+}
+
+.destination-info h3 {
+font-size: 21px;
+}
+
+.destination-info p {
+font-size: 14px;
+}
+}

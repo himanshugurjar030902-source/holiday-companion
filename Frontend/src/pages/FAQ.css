@@ -1,0 +1,125 @@
+/* FAQ PAGE */
+.faq-page {
+  min-height: 80vh;
+  padding: 65px 20px;
+  box-sizing: border-box;
+  background:
+    linear-gradient(rgba(15, 35, 55, 0.65), rgba(15, 35, 55, 0.75)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=85");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* FAQ HEADER */
+.faq-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.faq-header h1 {
+  font-size: clamp(28px, 4vw, 38px);
+  color: white;
+  margin-bottom: 12px;
+}
+
+.faq-header p {
+  color: #e2eaf2;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* FAQ CONTAINER */
+.faq-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* FAQ ITEM */
+.faq-item {
+  background: rgba(255, 255, 255, 0.97);
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.faq-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.16);
+}
+
+/* QUESTION */
+.faq-question {
+  width: 100%;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  color: #183b56;
+  font-size: 17px;
+  font-weight: 600;
+  gap: 15px;
+}
+
+.faq-question:hover {
+  color: #ff6b35;
+}
+
+.faq-icon {
+  font-size: 25px;
+  color: #ff6b35;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+/* ANSWER */
+.faq-answer {
+  padding: 0 24px 20px;
+  border-top: 1px solid #edf0f3;
+}
+
+.faq-answer p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-top: 15px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .faq-page {
+    padding: 40px 15px;
+    background-attachment: scroll;
+  }
+
+  .faq-header {
+    margin-bottom: 30px;
+  }
+
+  .faq-header h1 {
+    font-size: 27px;
+  }
+
+  .faq-header p {
+    font-size: 14px;
+  }
+
+  .faq-question {
+    padding: 17px;
+    font-size: 15px;
+  }
+
+  .faq-answer {
+    padding: 0 17px 17px;
+  }
+
+  .faq-answer p {
+    font-size: 14px;
+  }
+}

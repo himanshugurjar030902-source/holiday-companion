@@ -1,0 +1,160 @@
+.road-journey {
+width: 100%;
+padding: 75px 20px 40px;
+overflow: hidden;
+box-sizing: border-box;
+background: linear-gradient(180deg, #dff3ff 0%, #f5fbff 65%, #ffffff 100%);
+}
+
+.journey-title {
+text-align: center;
+margin-bottom: 35px;
+}
+
+.journey-title span {
+color: #1685c5;
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 3px;
+}
+
+.journey-title h2 {
+color: #123454;
+font-size: clamp(28px, 4vw, 44px);
+font-weight: 800;
+margin: 12px 0;
+}
+
+.journey-title p {
+color: #64748b;
+font-size: 16px;
+}
+
+.journey-landscape {
+position: relative;
+max-width: 1200px;
+height: 440px;
+margin: auto;
+border-radius: 28px;
+overflow: hidden;
+background: linear-gradient(180deg, #83d4fa 0%, #d9f3ff 65%, #8bcf91 100%);
+box-shadow: 0 20px 45px rgba(30, 90, 130, 0.14);
+}
+
+.journey-sun {
+position: absolute;
+width: 95px;
+height: 95px;
+top: 45px;
+right: 16%;
+border-radius: 50%;
+background: #fff4b0;
+box-shadow: 0 0 65px rgba(255, 244, 176, 0.8);
+}
+
+.mountain {
+position: absolute;
+bottom: 120px;
+width: 0;
+height: 0;
+border-left: 190px solid transparent;
+border-right: 190px solid transparent;
+border-bottom: 230px solid #6babc1;
+}
+
+.mountain-back {
+left: 5%;
+border-bottom-color: #8dbac7;
+}
+
+.mountain-front {
+right: 4%;
+bottom: 105px;
+border-bottom-color: #568d9d;
+transform: scale(1.2);
+}
+
+.journey-route {
+position: absolute;
+inset: 0;
+width: 100%;
+height: 100%;
+overflow: visible;
+}
+
+.journey-destination {
+position: absolute;
+z-index: 3;
+padding: 10px 16px;
+border-radius: 12px;
+background: rgba(255, 255, 255, 0.9);
+box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+text-align: center;
+}
+
+.journey-destination span {
+font-size: 23px;
+}
+
+.journey-destination h3 {
+color: #23445c;
+font-size: 14px;
+margin: 5px 0 0;
+}
+
+.destination-a {
+top: 20%;
+left: 13%;
+}
+
+.destination-b {
+top: 52%;
+left: 48%;
+}
+
+.destination-c {
+top: 12%;
+right: 8%;
+}
+
+.travel-van {
+transition: transform 0.15s linear;
+}
+
+@media (max-width: 600px) {
+.road-journey {
+padding: 50px 12px 25px;
+}
+
+.journey-landscape {
+height: 300px;
+border-radius: 18px;
+}
+
+.mountain {
+transform: scale(0.65);
+transform-origin: bottom left;
+}
+
+.mountain-front {
+transform: scale(0.75);
+transform-origin: bottom right;
+}
+
+.journey-destination {
+padding: 6px 9px;
+}
+
+.journey-destination h3 {
+font-size: 11px;
+}
+
+.journey-destination span {
+font-size: 17px;
+}
+
+.journey-sun {
+width: 60px;
+height: 60px;
+}
+}
